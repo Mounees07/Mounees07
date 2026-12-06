@@ -1,336 +1,235 @@
 
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                 MOUNEES KUMAR R - GITHUB PROFILE               -->
+<!--                         GitHub: Mounees07                       -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
-\<!--
-&#x20; GitHub Profile README
-&#x20; Owner: Mounees Kumar R
-&#x20; GitHub: Mounees07
-\-->
+<div align="center">
 
-\<!-- ===================== RESPONSIVE BANNER ===================== -->
+<!-- HERO BANNER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&text=MOUNEES%20KUMAR%20R&fontSize=55&fontColor=ffffff&color=0:120B1F,35:702963,70:D946A6,100:FF9ACB&stroke=FFB6D9&strokeWidth=1&animation=fadeIn&fontAlignY=48&desc=FULL%20STACK%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descSize=15&descAlignY=68&descColor=FFE4F1" />
 
-\<picture>
-&#x20; \<source media="(prefers-color-scheme: dark)" srcset="[https://capsule-render.vercel.app/api?type=rect&height=180&section=header&text=MOUNEES%20KUMAR%20R&fontSize=48&fontColor=FFFFFF&animation=fadeIn&color=0\:EF93C4,100\:FF69B4](https://capsule-render.vercel.app/api?type=rect\&height=180\&section=header\&text=MOUNEES%20KUMAR%20R\&fontSize=48\&fontColor=FFFFFF\&animation=fadeIn\&color=0\:EF93C4,100\:FF69B4)" />
-&#x20; \<source media="(prefers-color-scheme: light)" srcset="[https://capsule-render.vercel.app/api?type=rect&height=180&section=header&text=MOUNEES%20KUMAR%20R&fontSize=48&fontColor=FFFFFF&animation=fadeIn&color=0\:F8BBD0,100\:EF93C4](https://capsule-render.vercel.app/api?type=rect\&height=180\&section=header\&text=MOUNEES%20KUMAR%20R\&fontSize=48\&fontColor=FFFFFF\&animation=fadeIn\&color=0\:F8BBD0,100\:EF93C4)" />
-&#x20; \<img width="100%" alt="Mounees Kumar R Banner" src="[https://capsule-render.vercel.app/api?type=rect&height=180&section=header&text=MOUNEES%20KUMAR%20R&fontSize=48&fontColor=FFFFFF&animation=fadeIn&color=0\:EF93C4,100\:FF69B4](https://capsule-render.vercel.app/api?type=rect\&height=180\&section=header\&text=MOUNEES%20KUMAR%20R\&fontSize=48\&fontColor=FFFFFF\&animation=fadeIn\&color=0\:EF93C4,100\:FF69B4)" />
-\</picture>
+<br/>
 
-\<h1 align="center">Hey there, I'm Mounees Kumar R 👋\</h1>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=FF80BF&center=true&vCenter=true&width=750&lines=Hello%2C+World!+I'm+Mounees+Kumar+R+%F0%9F%91%8B;Full+Stack+Developer+in+Progress+%F0%9F%92%BB;Building+Web+Applications+%26+Digital+Solutions;Turning+Ideas+Into+Code+%E2%9C%A8;Learn.+Build.+Improve.+Repeat." alt="Typing SVG" />
 
-\<h3 align="center">🚀 Full Stack Developer | 💻 Computer Science Engineer | 🎨 Tech Enthusiast\</h3>
+<br/><br/>
 
-\<p align="center">
-&#x20; \<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-&#x20;   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+in+Progress;Building+Modern+Web+Applications;React+%7C+Node.js+%7C+MongoDB+%7C+MySQL;Turning+Ideas+Into+Digital+Experiences;Always+Learning%2C+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=3000\&pause=1000\&color=EF93C4\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Developer+in+Progress;Building+Modern+Web+Applications;React+%7C+Node.js+%7C+MongoDB+%7C+MySQL;Turning+Ideas+Into+Digital+Experiences;Always+Learning%2C+Always+Building)" alt="Typing SVG" />
-&#x20; \</a>
-\</p>
+<a href="https://github.com/Mounees07">
+<img src="https://komarev.com/ghpvc/?username=Mounees07&style=for-the-badge&color=DB4C9B&label=PROFILE+VIEWS" />
+</a>
+<a href="https://github.com/Mounees07?tab=followers">
+<img src="https://img.shields.io/github/followers/Mounees07?style=for-the-badge&color=BD5B9B&labelColor=241426&logo=github&label=FOLLOWERS" />
+</a>
+<a href="https://github.com/Mounees07?tab=repositories">
+<img src="https://img.shields.io/github/stars/Mounees07?style=for-the-badge&color=FF80BF&labelColor=241426&logo=github&label=TOTAL%20STARS" />
+</a>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Mounees07&label=PROFILE%20VIEWS&color=EF93C4&style=for-the-badge](https://komarev.com/ghpvc/?username=Mounees07\&label=PROFILE%20VIEWS\&color=EF93C4\&style=for-the-badge)" alt="Profile Views" />
-&#x20; \<a href="[https://github.com/Mounees07?tab=followers](https://github.com/Mounees07?tab=followers)">
-&#x20;   \<img src="[https://img.shields.io/github/followers/Mounees07?label=FOLLOWERS&style=for-the-badge&color=F8BBD0&labelColor=EF93C4](https://img.shields.io/github/followers/Mounees07?label=FOLLOWERS\&style=for-the-badge\&color=F8BBD0\&labelColor=EF93C4)" alt="Followers" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Mounees07?tab=repositories](https://github.com/Mounees07?tab=repositories)">
-&#x20;   \<img src="[https://img.shields.io/github/stars/Mounees07?label=TOTAL%20STARS&style=for-the-badge&color=FF69B4&labelColor=EF93C4](https://img.shields.io/github/stars/Mounees07?label=TOTAL%20STARS\&style=for-the-badge\&color=FF69B4\&labelColor=EF93C4)" alt="Stars" />
-&#x20; \</a>
-\</p>
+<br/><br/>
+
+**`Code` · `Create` · `Innovate` · `Repeat`**
+
+</div>
 
 ---
 
-\<!-- ===================== ABOUT ME ===================== -->
+## ✦ About Me
 
-\<h2 align="center">🌸 About Me\</h2>
+<table>
+<tr>
+<td width="65%" valign="top">
 
-\<table align="center">
-\<tr>
-\<td width="65%" valign="middle">
+### Hey! I'm Mounees 👨‍💻
 
-### Hey! I'm Mounees Kumar R.
+I'm a Computer Science graduate passionate about developing useful, scalable, and user-friendly software applications.
 
-I'm a Computer Science graduate passionate about building modern, scalable, and user-friendly web applications.
+- 🎓 **Education:** Bachelor's Degree in Computer Science
+- 💻 **Focus:** Full Stack Web Development
+- 🌱 **Currently exploring:** Modern frontend and backend development
+- ⚙️ **Backend:** Node.js, Express.js
+- 🎨 **Design:** Figma, Adobe XD
+- 🗄️ **Databases:** MySQL, MongoDB
+- 🚀 **Interests:** Web applications, UI/UX, problem solving
+- 🎬 **Creative side:** Video editing
+- 🤝 **Community:** Lions Club member
+- 📍 **Location:** Tamil Nadu, India
 
-I enjoy transforming ideas into practical digital solutions through programming, problem-solving, and creative thinking.
+<br/>
 
-- 🎓 Computer Science Engineering Graduate
-- 💻 Passionate about Full Stack Development
-- 🌱 Continuously learning frontend and backend technologies
-- ⚡ Working with React, Node.js, and databases
-- 🏗️ Interested in real-world software applications and Academic ERP systems
-- 🎨 Interested in UI/UX design and creative digital experiences
-- 🎬 Enjoy video editing and exploring creative technologies
-- 🤝 Interested in teamwork and collaborative development
-- 🦁 Lions Club member
-- 📍 Dharapuram, Tamil Nadu, India
+> "Great software is built one thoughtful line of code at a time."
 
-**My Goal:** To become a skilled Full Stack Developer and build impactful software solutions.
+</td>
+<td width="35%" align="center" valign="middle">
 
-\</td>
-\<td width="35%" align="center" valign="middle">
+<img src="https://github.com/Mounees07.png" width="210" alt="Mounees GitHub Avatar" />
 
-\<img src="[https://github.com/Mounees07.png](https://github.com/Mounees07.png)" width="200" alt="Mounees Kumar GitHub Avatar" />
+<br/><br/>
 
-\<br/>\<br/>
+<a href="https://github.com/Mounees07">
+<img src="https://img.shields.io/badge/GitHub-Mounees07-FF80BF?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-\<img src="[https://img.shields.io/badge/Developer-Full%20Stack-EF93C4?style=for-the-badge](https://img.shields.io/badge/Developer-Full%20Stack-EF93C4?style=for-the-badge)" />
+<br/><br/>
 
-\<br/>\<br/>
+<img src="https://img.shields.io/badge/Open%20To-Learning%20%26%20Building-702963?style=flat-square" />
 
-\<img src="[https://img.shields.io/badge/Location-Tamil%20Nadu%2C%20India-F8BBD0?style=for-the-badge](https://img.shields.io/badge/Location-Tamil%20Nadu%2C%20India-F8BBD0?style=for-the-badge)" />
-
-\<br/>\<br/>
-
-\<img src="[https://img.shields.io/badge/Status-Always%20Learning-FF69B4?style=for-the-badge](https://img.shields.io/badge/Status-Always%20Learning-FF69B4?style=for-the-badge)" />
-
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
-\<!-- ===================== TECH STACK ===================== -->
+## ✦ Technologies & Tools
 
-\<h2 align="center">🛠️ Technologies & Tools\</h2>
+<div align="center">
 
-\<h3 align="center">💻 Programming Languages\</h3>
+### Programming Languages
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,python,java,javascript&theme=light](https://skillicons.dev/icons?i=c,python,java,javascript\&theme=light)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=c,python,java,js&theme=dark" />
 
-\<h3 align="center">🎨 Frontend Development\</h3>
+### Frontend Development
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,figma,xd&theme=light](https://skillicons.dev/icons?i=html,css,js,react,figma,xd\&theme=light)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" />
 
-\<h3 align="center">⚙️ Backend Development\</h3>
+### Backend Development
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express&theme=light](https://skillicons.dev/icons?i=nodejs,express\&theme=light)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
 
-\<h3 align="center">🗄️ Databases\</h3>
+### Databases
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb&theme=light](https://skillicons.dev/icons?i=mysql,mongodb\&theme=light)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" />
 
-\<h3 align="center">🔧 Tools & Platforms\</h3>
+### Design & Development Tools
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,docker,postman,linux&theme=light](https://skillicons.dev/icons?i=git,github,vscode,docker,postman,linux\&theme=light)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=figma,xd,git,github,vscode,postman,docker,linux&theme=dark" />
+
+</div>
 
 ---
 
-\<!-- ===================== GITHUB STATISTICS ===================== -->
+## ✦ GitHub Analytics
 
-\<h2 align="center">📊 GitHub Statistics\</h2>
+<div align="center">
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Mounees07&show_icons=true&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=808080&bg_color=00000000&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Mounees07\&show_icons=true\&hide_border=true\&title_color=EF93C4\&icon_color=FF69B4\&text_color=808080\&bg_color=00000000\&include_all_commits=true)" alt="GitHub Statistics" />
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Mounees07&layout=compact&hide_border=true&title_color=EF93C4&text_color=808080&bg_color=00000000](https://github-readme-stats.vercel.app/api/top-langs/?username=Mounees07\&layout=compact\&hide_border=true\&title_color=EF93C4\&text_color=808080\&bg_color=00000000)" alt="Top Languages" />
-\</p>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mounees07&show_icons=true&count_private=true&hide_border=true&bg_color=120B1F&title_color=FF80BF&icon_color=FF80BF&text_color=F8DCEB&ring_color=FF80BF" />
 
----
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mounees07&layout=compact&langs_count=8&hide_border=true&bg_color=120B1F&title_color=FF80BF&text_color=F8DCEB" />
 
-\<h2 align="center">🔥 GitHub Contribution Streak\</h2>
+<br/><br/>
 
-\<p align="center">
-&#x20; \<img width="75%" src="[https://streak-stats.demolab.com?user=Mounees07&theme=transparent&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=EF93C4&sideLabels=F8BBD0&currStreakNum=FF69B4&sideNums=EF93C4&dates=808080](https://streak-stats.demolab.com?user=Mounees07\&theme=transparent\&hide_border=true\&ring=FF69B4\&fire=EF93C4\&currStreakLabel=EF93C4\&sideLabels=F8BBD0\&currStreakNum=FF69B4\&sideNums=EF93C4\&dates=808080)" alt="GitHub Streak" />
-\</p>
+<img width="75%" src="https://streak-stats.demolab.com?user=Mounees07&theme=dark&hide_border=true&background=120B1F&ring=FF80BF&fire=FF4D9D&currStreakLabel=FF80BF&sideLabels=F8DCEB&dates=C9A9BD" />
 
----
+<br/><br/>
 
-\<h2 align="center">📈 Contribution Activity Graph\</h2>
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mounees07&bg_color=120B1F&color=FF80BF&line=E879B9&point=FFFFFF&area=true&area_color=702963&hide_border=true&custom_title=MY%20CONTRIBUTION%20ACTIVITY" />
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Mounees07](https://github.com/Mounees07)">
-&#x20;   \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Mounees07&bg_color=00000000&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Mounees07\&bg_color=00000000\&color=EF93C4\&line=FF69B4\&point=F8BBD0\&area=true\&hide_border=true)" alt="GitHub Activity Graph" />
-&#x20; \</a>
-\</p>
+</div>
 
 ---
 
-\<!-- ===================== CONTRIBUTION SNAKE ===================== -->
+## ✦ Featured Projects
 
-\<h2 align="center">🐍 Contribution Snake\</h2>
+<div align="center">
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/Mounees07/Mounees07/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Mounees07/Mounees07/output/github-contribution-grid-snake.svg)" alt="Contribution Snake" width="100%" />
-\</p>
+<a href="https://github.com/Mounees07?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20My%20Repositories-702963?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-\<!--
-GITHUB ACTION SETUP
+</div>
 
-Create:
-.github/workflows/snake.yml
+### 🎓 Academic ERP — Centralized Academic Platform
 
-Use this workflow:
+A centralized academic management platform designed to organize institutional academic workflows.
 
+**Key areas:** Academic regulations, course management, faculty allocation, examination workflows, and role-based access.
+
+`React` `Node.js` `MySQL` `Docker`
+
+### 💰 Expense Tracker
+
+An expense management application designed to record transactions, organize spending categories, and monitor expenses.
+
+**Key areas:** Expense tracking, category management, transaction records, and database integration.
+
+`JavaScript` `Node.js` `Database`
+
+---
+
+## ✦ Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Mounees07/Mounees07/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" />
+
+</div>
+
+### Enable the Snake Animation
+
+Create `.github/workflows/snake.yml` inside your profile repository:
+
+```yaml
 name: Generate Contribution Snake
 
 on:
-&#x20; schedule:
-&#x20;   \- cron: "0 0 \* \* \*"
-&#x20; workflow_dispatch:
-&#x20; push:
-&#x20;   branches:
-&#x20;     \- main
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
 
 permissions:
-&#x20; contents: write
+  contents: write
 
 jobs:
-&#x20; generate:
-&#x20;   runs-on: ubuntu-latest
-&#x20;   timeout-minutes: 10
+  generate:
+    runs-on: ubuntu-latest
 
-&#x20;   steps:
-&#x20;     \- name: Generate Snake Animation
-&#x20;       uses: Platane/snk/svg-only\@v3
-&#x20;       with:
-&#x20;         github_user_name: Mounees07
-&#x20;         outputs: |
-&#x20;           dist/github-contribution-grid-snake.svg
-&#x20;           dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+    steps:
+      - name: Generate Snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: Mounees07
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-&#x20;     \- name: Deploy Snake
-&#x20;       uses: crazy-max/ghaction-github-pages\@v4
-&#x20;       with:
-&#x20;         target_branch: output
-&#x20;         build_dir: dist
-&#x20;       env:
-&#x20;         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-After creating the workflow:
-1\. Open your repository's Actions tab.
-2\. Run Generate Contribution Snake.
-3\. Confirm that the output branch is created.
-\-->
+      - name: Publish Snake
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+```
 
 ---
 
-\<!-- ===================== PROJECTS ===================== -->
+## ✦ Connect With Me
 
-\<h2 align="center">🚀 Featured Projects & Interests\</h2>
+<div align="center">
 
-\<table align="center">
-\<tr>
-\<td width="50%" valign="top">
+<a href="https://github.com/Mounees07">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://www.instagram.com/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
 
-\<h3 align="center">🎓 Academic ERP\</h3>
+<br/><br/>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Project-Academic%20Management-EF93C4?style=flat-square](https://img.shields.io/badge/Project-Academic%20Management-EF93C4?style=flat-square)" />
-\</p>
+**Let's connect, collaborate, and build something meaningful!**
 
-A centralized academic management platform designed to streamline institutional academic activities.
-
-**Technologies:**
-
-- React
-- Node.js
-- MySQL
-- JavaScript
-
-**Focus Areas:**
-
-- Academic administration
-- Role-based access control
-- Faculty and student management
-- Academic workflows
-
-\</td>
-\<td width="50%" valign="top">
-
-\<h3 align="center">💰 Expense Tracker\</h3>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Project-Personal%20Finance-FF69B4?style=flat-square](https://img.shields.io/badge/Project-Personal%20Finance-FF69B4?style=flat-square)" />
-\</p>
-
-A personal expense management application designed to track and organize financial transactions.
-
-**Technologies:**
-
-- JavaScript
-- Node.js
-- MySQL / PostgreSQL
-- Database Management
-
-**Focus Areas:**
-
-- Expense tracking
-- Category management
-- Financial records
-- Data visualization
-
-\</td>
-\</tr>
-\</table>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/Mounees07?tab=repositories](https://github.com/Mounees07?tab=repositories)">
-&#x20;   \<img src="[https://img.shields.io/badge/Explore%20My%20Repositories-EF93C4?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20My%20Repositories-EF93C4?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+</div>
 
 ---
 
-\<!-- ===================== CONNECT ===================== -->
+<div align="center">
 
-\<h2 align="center">🌐 Let's Connect!\</h2>
+### 💗 Thanks for visiting my profile!
 
-\<p align="center">
-&#x20; \<i>Have an interesting idea, project, or opportunity? Let's connect and build something amazing!\</i>
-\</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:FF9ACB,50:D946A6,100:702963&section=footer" width="100%" />
 
-\<p align="center">
+<sub>Designed with 💗 by Mounees Kumar R · GitHub: Mounees07</sub>
 
-\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)" target="\_blank">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-\</a>
-
-\<a href="[https://x.com/](https://x.com/)" target="\_blank">
-&#x20; \<img src="[https://img.shields.io/badge/X-Follow-181717?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-Follow-181717?style=for-the-badge\&logo=x\&logoColor=white)" alt="X" />
-\</a>
-
-\<a href="[https://www.instagram.com/](https://www.instagram.com/)" target="\_blank">
-&#x20; \<img src="[https://img.shields.io/badge/Instagram-Follow-FF69B4?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-FF69B4?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram" />
-\</a>
-
-\<a href="[https://www.tiktok.com/](https://www.tiktok.com/)" target="\_blank">
-&#x20; \<img src="[https://img.shields.io/badge/TikTok-Follow-181717?style=for-the-badge&logo=tiktok&logoColor=white](https://img.shields.io/badge/TikTok-Follow-181717?style=for-the-badge\&logo=tiktok\&logoColor=white)" alt="TikTok" />
-\</a>
-
-\<a href="[https://www.youtube.com/](https://www.youtube.com/)" target="\_blank">   \<img src="[https://img.shields.io/badge/YouTube-Subscribe-FF69B4?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-Subscribe-FF69B4?style=for-the-badge\&logo=youtube\&logoColor=white)" alt="YouTube" /> \</a>
-
-\<a href="mailto\:YOUR_EMAIL_ADDRESS">   \<img src="[https://img.shields.io/badge/Email-Contact-EF93C4?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EF93C4?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" /> \</a>
-
-\</p>
-
----
-
-\<!-- ===================== FOOTER ===================== -->
-
-\<h2 align="center">💗 Thank You for Visiting!\</h2>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Thanks%20for%20visiting!-EF93C4?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Thanks%20for%20visiting!-EF93C4?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</p>
-
-\<p align="center">
-&#x20; \<b>Keep Learning. Keep Building. Keep Growing. 🚀\</b>
-\</p>
-
-\<p align="center">
-&#x20; \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:EF93C4,50\:F8BBD0,100\:FF69B4\&height=120\&section=footer)" alt="Pink Waving Footer" />
-\</p>
-
-\<p align="center">
-&#x20; \<i>Made with 💗 and lots of ☕ by Mounees Kumar R\</i>
-\</p>
-
-\<p align="center">
-&#x20; © 2026 Mounees Kumar R
-\</p>
+</div>
